@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AwkCall</string>
+    <string name="tagline">an app to use whenever you are stuck somewhere awkward lol</string>
+    <string name="author_line">an app made by a bored dude: heiden</string>
+    <string name="privacy_note">Calls are simulated on this device. AwkCall does not contact telephone numbers or upload your contacts.</string>
+    <string name="volume_service_label">AwkCall volume shortcut</string>
+    <string name="volume_service_description">Lets AwkCall start a simulated call when you hold both volume buttons. It only listens for the volume buttons.</string>
+</resources>
