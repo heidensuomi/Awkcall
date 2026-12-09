@@ -11,7 +11,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack project
-        run: unzip -q AwkCall.zip
+        run: |
+          unzip -q AwkCall.zip
+          sed -i 's/CONTENT_TYPE_SONIC\b/CONTENT_TYPE_SONIFICATION/' AwkCall/app/src/main/java/com/awkcall/hei/app/call/Buzzer.kt AwkCall/app/src/main/java/com/awkcall/hei/app/call/Ringer.kt
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
